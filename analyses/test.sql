@@ -1,0 +1,1 @@
+{{audit_helper.compare_relations(source ('eth','CONTRACTS'), source('eth','CONTRACTS_clone'))}}

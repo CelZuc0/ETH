@@ -1,0 +1,14 @@
+version: 2
+
+models:
+- name: stg_transactions
+  description : Transactions blabla...
+  columns:
+  - name : HASH
+    description : >
+      bliblio sldfnskfdfjgjgfhdgfd
+      gjgfjdsfjdgfhd
+      jhdsfhfdsfh
+    data_tests:
+      - unique
+      - not_null

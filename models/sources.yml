@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: eth
+    database: GSO_DATABASE_C_ZURITA  
+    schema: ETH_SCHEMA  
+    tables:
+      - name: CONTRACTS
+      - name: CONTRACTS_clone
+      - name: TOKEN_TRANSFERS
+      - name: TRANSACTIONS
