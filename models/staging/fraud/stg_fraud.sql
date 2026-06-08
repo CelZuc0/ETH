@@ -1,3 +1,5 @@
+{{ config(group='fraud_risk', access ='private' )}}
+
 select
 t.FROM_ADDRESS,
 c.BYTECODE,

@@ -53,3 +53,5 @@ vars:
   dispatch:
   - macro_namespace: dbt_utils
     search_order: ['eth', 'dbt_utils']
+
+restrict-access: true
