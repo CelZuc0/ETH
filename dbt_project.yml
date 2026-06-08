@@ -37,6 +37,10 @@ models:
         - powerbi
         - report
       +schema : marts
+      analytics:
+        stablecoint_activity_per_day:
+          +post-hook:
+            -"{{ create_latest_version_view() }}"
 
 
 vars:
@@ -48,3 +52,5 @@ vars:
   dispatch:
   - macro_namespace: dbt_utils
     search_order: ['eth', 'dbt_utils']
+
+restrict-access: true

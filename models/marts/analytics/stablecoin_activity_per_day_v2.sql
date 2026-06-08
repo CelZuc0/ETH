@@ -1,9 +1,8 @@
 select 
 t.DATE,
-t.TOKEN_ADDRESS,
 s.type,
-s.symbol,
 {{conversion ('t.value','s.decimals')}} as TOTAL_USD_VALUE
+
 
 FROM {{ ref('stg_token_transfers') }} t
 
@@ -14,6 +13,4 @@ where s.contract_addresses is not null
 
 group by 
 t.DATE,
-t.TOKEN_ADDRESS,
-s.type,
-s.symbol
+s.type
